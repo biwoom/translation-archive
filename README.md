@@ -1,6 +1,6 @@
 # 비움 기존 번역 보존본
 
-2026-12-16 · 제1판 · [비움 불교문헌](https://biwoom.github.io/text/)
+2026-12-16 · 제1판 · 2026-12-17 안내 갱신 · [비움 불교문헌](https://biwoom.github.io/text/)
 
 비움의 현행 역경 체계를 도입하기 전에 공개한 한국어 번역 685편을 보존한다. 각 문헌의 서지와 번역 기준, 저본 및 참조 판본은 아래 문헌정보에서 확인할 수 있다. 기존 감수 기록을 현행 D·R 단계로 환산하지 않는다. 신역이 있는 문헌에서는 ‘기존 번역’을 선택한다.
 
@@ -10,6 +10,8 @@
 | [대승현론](https://biwoom.github.io/text/library/57e84aa08ef835/) | 53편 |
 | [마하붓다왐사](https://biwoom.github.io/text/library/0e519513f4c7c9/) | 239편 |
 | [담마빠다이야기](https://biwoom.github.io/text/library/2e523ea50c1cac/) | 374편 |
+
+**목록을 읽는 법**　`biwoom.translation-archive/1`은 기존 번역의 보존 규격이다. [신역](https://biwoom.github.io/translation/)의 편·판별 감수 기록과 `biwoom.publication` 4.0.0의 공개 승인은 별도로 관리한다. 같은 문헌에서 신역이 나와도 이 목록의 ID와 열람 주소를 유지한다. 신역 때문에 보존 파일을 교체하거나 새 감수 단계로 등록하지 않는다.
 
 ## 보존과 교정
 
